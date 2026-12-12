@@ -9719,7 +9719,7 @@
         "name": "南三陸",
         "region": "宮城県",
         "sub_region": null,
-        "is_suspended": true,
+        "is_suspended": false,
         "location": {
             "latitude": 38.6993,
             "longitude": 141.4176
@@ -39171,7 +39171,7 @@
         "name": "西ノ島",
         "region": "島根県",
         "sub_region": null,
-        "is_suspended": true,
+        "is_suspended": false,
         "location": {
             "latitude": 36.093,
             "longitude": 132.9838
