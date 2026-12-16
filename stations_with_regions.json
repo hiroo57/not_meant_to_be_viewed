@@ -24352,7 +24352,7 @@
         "name": "相泊",
         "region": "北海道",
         "sub_region": null,
-        "is_suspended": true,
+        "is_suspended": false,
         "location": {
             "latitude": 44.106,
             "longitude": 145.2478
