@@ -22990,7 +22990,9 @@
             }
         },
         "forecast_region": "福島県浜通り",
-        "forecast_code": "251"
+        "forecast_code": "251",
+        "arv": 0.98,
+        "terrain_type": "丘陵"
     },
     {
         "type": "k_NET",
@@ -25949,7 +25951,9 @@
             }
         },
         "forecast_region": "紋別地方",
-        "forecast_code": "142"
+        "forecast_code": "142",
+        "arv": 1.19,
+        "terrain_type": "扇状地"
     },
     {
         "type": "k_NET",
@@ -25974,7 +25978,9 @@
             }
         },
         "forecast_region": "紋別地方",
-        "forecast_code": "142"
+        "forecast_code": "142",
+        "arv": 0.81,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -25999,7 +26005,9 @@
             }
         },
         "forecast_region": "北見地方",
-        "forecast_code": "141"
+        "forecast_code": "141",
+        "arv": 1.23,
+        "terrain_type": "扇状地"
     },
     {
         "type": "k_NET",
@@ -26024,7 +26032,9 @@
             }
         },
         "forecast_region": "北見地方",
-        "forecast_code": "141"
+        "forecast_code": "141",
+        "arv": 1.44,
+        "terrain_type": "砂州・砂礫州"
     },
     {
         "type": "k_NET",
@@ -26049,7 +26059,9 @@
             }
         },
         "forecast_region": "北見地方",
-        "forecast_code": "141"
+        "forecast_code": "141",
+        "arv": 0.85,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -26074,7 +26086,9 @@
             }
         },
         "forecast_region": "北見地方",
-        "forecast_code": "141"
+        "forecast_code": "141",
+        "arv": 0.94,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -26099,7 +26113,9 @@
             }
         },
         "forecast_region": "網走地方",
-        "forecast_code": "140"
+        "forecast_code": "140",
+        "arv": 1.04,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -26124,7 +26140,9 @@
             }
         },
         "forecast_region": "北見地方",
-        "forecast_code": "141"
+        "forecast_code": "141",
+        "arv": 0.95,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -26149,7 +26167,9 @@
             }
         },
         "forecast_region": "網走地方",
-        "forecast_code": "140"
+        "forecast_code": "140",
+        "arv": 0.87,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -26174,7 +26194,9 @@
             }
         },
         "forecast_region": "網走地方",
-        "forecast_code": "140"
+        "forecast_code": "140",
+        "arv": 1.81,
+        "terrain_type": "三角州・海岸低地"
     },
     {
         "type": "k_NET",
@@ -26199,7 +26221,9 @@
             }
         },
         "forecast_region": "網走地方",
-        "forecast_code": "140"
+        "forecast_code": "140",
+        "arv": 1.68,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -26224,7 +26248,9 @@
             }
         },
         "forecast_region": "網走地方",
-        "forecast_code": "140"
+        "forecast_code": "140",
+        "arv": 1.85,
+        "terrain_type": "砂丘"
     },
     {
         "type": "k_NET",
@@ -26249,7 +26275,9 @@
             }
         },
         "forecast_region": "網走地方",
-        "forecast_code": "140"
+        "forecast_code": "140",
+        "arv": 1.12,
+        "terrain_type": "岩石台地"
     },
     {
         "type": "k_NET",
@@ -26274,7 +26302,9 @@
             }
         },
         "forecast_region": "北見地方",
-        "forecast_code": "141"
+        "forecast_code": "141",
+        "arv": 0.77,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -26299,7 +26329,9 @@
             }
         },
         "forecast_region": "根室地方北部",
-        "forecast_code": "165"
+        "forecast_code": "165",
+        "arv": 1.12,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -26324,7 +26356,9 @@
             }
         },
         "forecast_region": "根室地方北部",
-        "forecast_code": "165"
+        "forecast_code": "165",
+        "arv": 1.25,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -26349,7 +26383,9 @@
             }
         },
         "forecast_region": "根室地方北部",
-        "forecast_code": "165"
+        "forecast_code": "165",
+        "arv": 1.32,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -26374,7 +26410,9 @@
             }
         },
         "forecast_region": "根室地方北部",
-        "forecast_code": "165"
+        "forecast_code": "165",
+        "arv": 1.85,
+        "terrain_type": "砂州・砂丘間低地"
     },
     {
         "type": "k_NET",
@@ -26399,7 +26437,9 @@
             }
         },
         "forecast_region": "根室地方北部",
-        "forecast_code": "165"
+        "forecast_code": "165",
+        "arv": 1.52,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -26424,7 +26464,9 @@
             }
         },
         "forecast_region": "根室地方中部",
-        "forecast_code": "166"
+        "forecast_code": "166",
+        "arv": 1.37,
+        "terrain_type": "ローム台地"
     },
     {
         "type": "k_NET",
@@ -26449,7 +26491,9 @@
             }
         },
         "forecast_region": "根室地方中部",
-        "forecast_code": "166"
+        "forecast_code": "166",
+        "arv": 1.38,
+        "terrain_type": "ローム台地"
     },
     {
         "type": "k_NET",
@@ -26474,7 +26518,9 @@
             }
         },
         "forecast_region": "根室地方中部",
-        "forecast_code": "166"
+        "forecast_code": "166",
+        "arv": 2.37,
+        "terrain_type": "三角州・海岸低地"
     },
     {
         "type": "k_NET",
@@ -26877,7 +26923,9 @@
             }
         },
         "forecast_region": "釧路地方中南部",
-        "forecast_code": "161"
+        "forecast_code": "161",
+        "arv": 1.75,
+        "terrain_type": "三角州・海岸低地"
     },
     {
         "type": "k_NET",
@@ -27037,7 +27085,9 @@
             }
         },
         "forecast_region": "十勝地方中部",
-        "forecast_code": "156"
+        "forecast_code": "156",
+        "arv": 1.33,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -33542,7 +33592,9 @@
             }
         },
         "forecast_region": "香川県東部",
-        "forecast_code": "610"
+        "forecast_code": "610",
+        "arv": 1.48,
+        "terrain_type": "埋立地"
     },
     {
         "type": "k_NET",
@@ -33567,7 +33619,9 @@
             }
         },
         "forecast_region": "香川県西部",
-        "forecast_code": "611"
+        "forecast_code": "611",
+        "arv": 1.33,
+        "terrain_type": "扇状地"
     },
     {
         "type": "k_NET",
@@ -35533,7 +35587,9 @@
             }
         },
         "forecast_region": "京都府南部",
-        "forecast_code": "511"
+        "forecast_code": "511",
+        "arv": 0.57,
+        "terrain_type": "山地"
     },
     {
         "type": "k_NET",
@@ -36368,7 +36424,9 @@
             }
         },
         "forecast_region": "宮城県中部",
-        "forecast_code": "222"
+        "forecast_code": "222",
+        "arv": 1.44,
+        "terrain_type": "砂州・砂礫州"
     },
     {
         "type": "k_NET",
@@ -37581,7 +37639,9 @@
             }
         },
         "forecast_region": "長野県北部",
-        "forecast_code": "420"
+        "forecast_code": "420",
+        "arv": 1.06,
+        "terrain_type": "扇状地"
     },
     {
         "type": "k_NET",
@@ -37606,7 +37666,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 0.86,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -37631,7 +37693,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 1.0,
+        "terrain_type": "扇状地"
     },
     {
         "type": "k_NET",
@@ -37656,7 +37720,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 1.24,
+        "terrain_type": "火山山麓地"
     },
     {
         "type": "k_NET",
@@ -37681,7 +37747,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 0.75,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -37706,7 +37774,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 0.99,
+        "terrain_type": "扇状地"
     },
     {
         "type": "k_NET",
@@ -37731,7 +37801,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 0.75,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -37756,7 +37828,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 0.76,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -37781,7 +37855,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 1.88,
+        "terrain_type": "三角州・海岸低地"
     },
     {
         "type": "k_NET",
@@ -37806,7 +37882,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 1.4,
+        "terrain_type": "火山山麓地"
     },
     {
         "type": "k_NET",
@@ -37831,7 +37909,9 @@
             }
         },
         "forecast_region": "長野県中部",
-        "forecast_code": "421"
+        "forecast_code": "421",
+        "arv": 0.73,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -37856,7 +37936,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 0.72,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -37881,7 +37963,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 0.77,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -37906,7 +37990,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 1.0,
+        "terrain_type": "扇状地"
     },
     {
         "type": "k_NET",
@@ -37931,7 +38017,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 1.08,
+        "terrain_type": "ローム台地"
     },
     {
         "type": "k_NET",
@@ -37956,7 +38044,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 1.0,
+        "terrain_type": "山麓地"
     },
     {
         "type": "k_NET",
@@ -37981,7 +38071,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 0.81,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -38006,7 +38098,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 1.1,
+        "terrain_type": "ローム台地"
     },
     {
         "type": "k_NET",
@@ -38031,7 +38125,9 @@
             }
         },
         "forecast_region": "長野県南部",
-        "forecast_code": "422"
+        "forecast_code": "422",
+        "arv": 0.78,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -38056,7 +38152,9 @@
             }
         },
         "forecast_region": "長崎県北部",
-        "forecast_code": "730"
+        "forecast_code": "730",
+        "arv": 0.89,
+        "terrain_type": "丘陵"
     },
     {
         "type": "k_NET",
@@ -38081,7 +38179,9 @@
             }
         },
         "forecast_region": "長崎県北部",
-        "forecast_code": "730"
+        "forecast_code": "730",
+        "arv": 1.75,
+        "terrain_type": "三角州・海岸低地"
     },
     {
         "type": "k_NET",
@@ -38106,7 +38206,9 @@
             }
         },
         "forecast_region": "長崎県北部",
-        "forecast_code": "730"
+        "forecast_code": "730",
+        "arv": 0.91,
+        "terrain_type": "丘陵"
     },
     {
         "type": "k_NET",
@@ -38131,7 +38233,9 @@
             }
         },
         "forecast_region": "長崎県北部",
-        "forecast_code": "730"
+        "forecast_code": "730",
+        "arv": 0.96,
+        "terrain_type": "丘陵"
     },
     {
         "type": "k_NET",
@@ -38156,7 +38260,9 @@
             }
         },
         "forecast_region": "長崎県北部",
-        "forecast_code": "730"
+        "forecast_code": "730",
+        "arv": 1.44,
+        "terrain_type": "砂州・砂礫州"
     },
     {
         "type": "k_NET",
@@ -38181,7 +38287,9 @@
             }
         },
         "forecast_region": "長崎県南西部",
-        "forecast_code": "731"
+        "forecast_code": "731",
+        "arv": 1.75,
+        "terrain_type": "三角州・海岸低地"
     },
     {
         "type": "k_NET",
@@ -39367,7 +39475,9 @@
             }
         },
         "forecast_region": "新潟県上越",
-        "forecast_code": "370"
+        "forecast_code": "370",
+        "arv": 0.84,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
@@ -40445,7 +40555,9 @@
             }
         },
         "forecast_region": "岡山県南部",
-        "forecast_code": "581"
+        "forecast_code": "581",
+        "arv": 1.37,
+        "terrain_type": "谷底低地"
     },
     {
         "type": "k_NET",
@@ -43575,7 +43687,9 @@
             }
         },
         "forecast_region": "徳島県南部",
-        "forecast_code": "601"
+        "forecast_code": "601",
+        "arv": 0.57,
+        "terrain_type": "山地"
     },
     {
         "type": "k_NET",
@@ -43600,7 +43714,9 @@
             }
         },
         "forecast_region": "徳島県南部",
-        "forecast_code": "601"
+        "forecast_code": "601",
+        "arv": 1.12,
+        "terrain_type": "岩石台地"
     },
     {
         "type": "k_NET",
@@ -43652,7 +43768,9 @@
             }
         },
         "forecast_region": "徳島県北部",
-        "forecast_code": "600"
+        "forecast_code": "600",
+        "arv": 0.96,
+        "terrain_type": "砂礫質台地"
     },
     {
         "type": "k_NET",
